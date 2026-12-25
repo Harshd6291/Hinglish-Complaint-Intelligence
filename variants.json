@@ -1,0 +1,149 @@
+{
+  "hinglish_variants": {
+    "nahi": [
+      "nahin",
+      "nhi",
+      "nahee",
+      "nahii"
+    ],
+    "paisa": [
+      "paise",
+      "pese",
+      "pesa",
+      "paiza"
+    ],
+    "wapas": [
+      "vapas",
+      "wapis",
+      "vapis",
+      "wapus"
+    ],
+    "bahut": [
+      "bohot",
+      "bhot",
+      "boht",
+      "bohut",
+      "bahot",
+      "bhut"
+    ],
+    "accha": [
+      "achha",
+      "acha",
+      "achcha"
+    ],
+    "theek": [
+      "thik",
+      "theak",
+      "thek"
+    ],
+    "kya": [
+      "kyaa"
+    ],
+    "kyun": [
+      "kyu",
+      "kyon",
+      "kiu"
+    ],
+    "bekar": [
+      "bekaar",
+      "bekaaar"
+    ],
+    "bakwas": [
+      "bakwaas",
+      "bakvas",
+      "bkwas"
+    ],
+    "ghatiya": [
+      "ghatia",
+      "ghatiyaa"
+    ],
+    "karo": [
+      "kro",
+      "karoo"
+    ],
+    "abhi": [
+      "abi",
+      "abhee"
+    ],
+    "jaldi": [
+      "jldi",
+      "jaldee"
+    ],
+    "mujhe": [
+      "mjhe",
+      "muje"
+    ],
+    "lekin": [
+      "lkn",
+      "laken"
+    ],
+    "sirf": [
+      "srf",
+      "sirph"
+    ],
+    "pehle": [
+      "pahle",
+      "phle"
+    ],
+    "dhokha": [
+      "dhoka",
+      "dhokhaa"
+    ],
+    "dikkat": [
+      "dikat",
+      "diqqat"
+    ],
+    "shikayat": [
+      "shikaayat",
+      "shikaiyat",
+      "shikayt"
+    ],
+    "bilkul": [
+      "bilkl",
+      "bilkool"
+    ],
+    "sahi": [
+      "sahee"
+    ],
+    "galat": [
+      "ghalat",
+      "galt"
+    ],
+    "kharab": [
+      "kharaab",
+      "kharb"
+    ],
+    "refund": [
+      "rifund",
+      "refnd"
+    ]
+  },
+  "abbreviations": {
+    "pls": "please",
+    "plz": "please",
+    "plss": "please",
+    "thx": "thanks",
+    "thnx": "thanks",
+    "tnx": "thanks",
+    "acc": "account",
+    "accnt": "account",
+    "ord": "order",
+    "cust": "customer",
+    "msg": "message",
+    "txn": "transaction",
+    "trxn": "transaction",
+    "ur": "your",
+    "u": "you",
+    "bcz": "because",
+    "bcoz": "because",
+    "coz": "because",
+    "tym": "time",
+    "hr": "hours",
+    "hrs": "hours"
+  },
+  "phrases": {
+    "cust care": "customer care",
+    "pay tm": "paytm",
+    "phone pe": "phonepe"
+  }
+}
